@@ -1,0 +1,19 @@
+[submodule "backend"]
+	path = backend
+	url = https://github.com/panacea-icono/panas-landing-backend.git
+	branch = main
+
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/panacea-icono/panas-landing-frontend.git
+	branch = main
+
+[submodule "ai"]
+	path = ai
+	url = https://github.com/panacea-icono/panas-landing-ai.git
+	branch = main
+
+[submodule "analytics"]
+	path = analytics
+	url = https://github.com/panacea-icono/panas-landing-analytics.git
+	branch = main
