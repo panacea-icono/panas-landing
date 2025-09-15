@@ -1,0 +1,2768 @@
+# Copyright (C) 2025 Hostinger
+# This file is distributed under the GPL-2.0+.
+msgid ""
+msgstr ""
+"Project-Id-Version: Hostinger Amazon Affiliate Connector 2.0.18\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/hostinger-"
+"affiliate-plugin\n"
+"Last-Translator: \n"
+"Language-Team: English (United States)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-01-06T13:54:31+00:00\n"
+"PO-Revision-Date: 2025-05-23 12:24+0000\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Domain: hostinger-affiliate-plugin\n"
+"Language: en_US\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Loco-Version: 2.6.14; wp-6.7.1"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:883
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid " Add new table"
+msgstr " Add new table"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:795
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid " Add/Edit products to list"
+msgstr " Add/Edit products to list"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:841
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid " Edit table"
+msgstr " Edit table"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:441
+#, fuzzy
+msgid " Search for product(s) without ASIN"
+msgstr " Search for product(s) without ASIN"
+
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid " Search for product(s) without ID"
+msgstr " Search for product(s) without ID"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:821
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "-- Choose table data --"
+msgstr "-- Choose table data --"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:621
+#: amazon-gutenberg-block/src/edit.js:654
+#: amazon-gutenberg-block/src/edit.js:982
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "-- Select from list --"
+msgstr "-- Select from list --"
+
+#: src/Localization/AdminTranslations.php:306
+#, fuzzy
+msgid ""
+"<strong>Amazon is available in</strong>: Australia, Belgium, Brazil, Canada, "
+"Egypt, France, Germany, India, Italy, Japan, Mexico, Netherlands, Poland, "
+"Saudi Arabia, Singapore, Spain, Sweden, Turkey, United Arab Emirates, United "
+"Kingdom, United States."
+msgstr ""
+"<strong>Amazon is available in</strong>: Australia, Belgium, Brazil, Canada, "
+"Egypt, France, Germany, India, Italy, Japan, Mexico, Netherlands, Poland, "
+"Saudi Arabia, Singapore, Spain, Sweden, Turkey, United Arab Emirates, United "
+"Kingdom, United States."
+
+#: src/Localization/AdminTranslations.php:307
+#, fuzzy
+msgid ""
+"<strong>Mercado Livre is available in</strong>: Argentina, Brazil, Mexico."
+msgstr ""
+"<strong>Mercado Livre is available in</strong>: Argentina, Brazil, Mexico."
+
+#: src/Localization/AdminTranslations.php:275
+#, fuzzy
+msgid "A table can display up to 6 products."
+msgstr "A table can display up to 6 products."
+
+#: src/Localization/AdminTranslations.php:58
+#, fuzzy
+msgid "Access key"
+msgstr "Access key"
+
+#: src/Localization/AdminTranslations.php:75
+#, fuzzy
+msgid "Access key cannot contain special characters"
+msgstr "Access key cannot contain special characters"
+
+#: src/Localization/AdminTranslations.php:76
+#, fuzzy
+msgid "Access key must be 20 characters long"
+msgstr "Access key must be 20 characters long"
+
+#: src/Localization/AdminTranslations.php:66
+#, fuzzy
+msgid "Access key must be combination of letters and numbers"
+msgstr "Access key must be combination of letters and numbers"
+
+#: src/Localization/AdminTranslations.php:222
+#, fuzzy
+msgid "Add"
+msgstr "Add"
+
+#: src/Localization/AdminTranslations.php:167
+#, fuzzy
+#| msgid "Add “Link Amazon product(s)” in block editor"
+msgid "Add \"Link Amazon product(s)\" in block editor"
+msgstr "Add “Link Amazon product(s)” in block editor"
+
+#: src/Localization/AdminTranslations.php:109
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:316
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Add a few products and describe them briefly."
+msgstr "Add a few products and describe them briefly."
+
+#: src/Localization/AdminTranslations.php:97
+#, fuzzy
+msgid "Add a new post"
+msgstr "Add a new post"
+
+#: amazon-gutenberg-block/dist/index.js:2
+#: amazon-gutenberg-block/src/components/products_selected.js:400
+#: mercado-gutenberg-block/dist/index.js:1
+#, fuzzy
+msgid "Add a new product"
+msgstr "Add a new product"
+
+#: src/Localization/AdminTranslations.php:256
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/views/TableConfiguration.jsx:91
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Add a new table configuration"
+msgstr "Add a new table configuration"
+
+#: src/Localization/AdminTranslations.php:28
+#: src/Localization/AdminTranslations.php:40
+#, fuzzy
+msgid "Add a product block"
+msgstr "Add a product block"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:306
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Add a single product with detailed description."
+msgstr "Add a single product with detailed description."
+
+#: src/Localization/AdminTranslations.php:247
+#, fuzzy
+msgid "Add at least 2 products to continue."
+msgstr "Add at least 2 products to continue."
+
+#: src/Localization/AdminTranslations.php:252
+#, fuzzy
+msgid "Add at least one product data row."
+msgstr "Add at least one product data row."
+
+#: src/Localization/AdminTranslations.php:249
+#, fuzzy
+msgid "Add at least two products to continue"
+msgstr "Add at least two products to continue"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/components/product_list_bestsellers.js:16
+#, fuzzy
+msgid "Add best-sellers"
+msgstr "Add best-sellers"
+
+#: src/Localization/AdminTranslations.php:236
+#, fuzzy
+msgid "Add highlight"
+msgstr "Add highlight"
+
+#: src/Localization/AdminTranslations.php:113
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:326
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Add multiple similar products and compare them."
+msgstr "Add multiple similar products and compare them."
+
+#: src/Localization/AdminTranslations.php:223
+#: amazon-gutenberg-block/dist/index.js:2
+#: amazon-gutenberg-block/src/components/product_selector.js:172
+#, fuzzy
+msgid "Add product"
+msgstr "Add product"
+
+#: src/Localization/AdminTranslations.php:30
+#: src/Localization/AdminTranslations.php:42
+#: src/Localization/AdminTranslations.php:144
+#: src/Localization/AdminTranslations.php:193
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/components/product_selector_multiple.js:273
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Add products"
+msgstr "Add products"
+
+#: src/Localization/AdminTranslations.php:235
+#, fuzzy
+msgid "Add row"
+msgstr "Add row"
+
+#: src/Localization/AdminTranslations.php:201
+#, fuzzy
+msgid "Add table"
+msgstr "Add table"
+
+#: src/Localization/AdminTranslations.php:199
+#, fuzzy
+msgid "Add the product data"
+msgstr "Add the product data"
+
+#: src/Localization/AdminTranslations.php:171
+#, fuzzy
+msgid "Add the product(s)"
+msgstr "Add the product(s)"
+
+#: src/Localization/AdminTranslations.php:24
+#, fuzzy
+msgid ""
+"Adding an Access key and Secret key will make your search results more "
+"accurate."
+msgstr ""
+"Adding an Access key and Secret key will make your search results more "
+"accurate."
+
+#: src/Localization/AdminTranslations.php:196
+#, fuzzy
+msgid "Affiliate link"
+msgstr "Affiliate link"
+
+#: src/Admin/Menus.php:54 src/Admin/Menus.php:55 src/Admin/Menus.php:73
+#: src/Localization/AdminTranslations.php:13
+#, fuzzy
+msgid "Affiliate Marketing"
+msgstr "Affiliate Marketing"
+
+#: src/Setup/Cpts.php:41
+#, fuzzy
+msgid "Affiliate tables"
+msgstr "Affiliate tables"
+
+#: amazon-gutenberg-block/dist/index.js:2
+#: amazon-gutenberg-block/src/components/products_selected.js:279
+#: amazon-gutenberg-block/src/components/products_selected.js:283
+#: amazon-gutenberg-block/src/components/products_selected.js:300
+#: mercado-gutenberg-block/dist/index.js:1
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Affiliate URL"
+msgstr "Affiliate URL"
+
+#: src/Localization/AdminTranslations.php:172
+#, fuzzy
+msgid ""
+"After choosing the layout, you need to find the product(s) that you want to "
+"promote in your post. You can copy-paste the ASIN or search the product(s) "
+"manually."
+msgstr ""
+"After choosing the layout, you need to find the product(s) that you want to "
+"promote in your post. You can copy-paste the ASIN or search the product(s) "
+"manually."
+
+#: src/Localization/AdminTranslations.php:70
+#, fuzzy
+msgid "Amazon"
+msgstr "Amazon"
+
+#: src/Localization/AdminTranslations.php:141
+#, fuzzy
+msgid "Amazon Affiliate"
+msgstr "Amazon Affiliate"
+
+#: src/Localization/Messages.php:16
+#, fuzzy
+msgid "Amazon API returned an error."
+msgstr "Amazon API returned an error."
+
+#: src/Localization/AdminTranslations.php:189
+#, fuzzy
+msgid "Amazon api was disconnected!"
+msgstr "Amazon api was disconnected!"
+
+#: src/Localization/AdminTranslations.php:72
+#, fuzzy
+msgid "Amazon Associates"
+msgstr "Amazon Associates"
+
+#: src/Repositories/TableRepository.php:300
+#, fuzzy
+msgid "Amazon Button"
+msgstr "Amazon Button"
+
+#: src/Localization/AdminTranslations.php:190
+#, fuzzy
+msgid "Amazon settings were successfully saved!"
+msgstr "Amazon settings were successfully saved!"
+
+#: src/Localization/AdminTranslations.php:57
+#, fuzzy
+msgid "API Settings"
+msgstr "API Settings"
+
+#: src/Localization/AdminTranslations.php:82
+#, fuzzy
+msgid "API status"
+msgstr "API status"
+
+#: src/Localization/AdminTranslations.php:282
+#, fuzzy
+msgid "Argentina"
+msgstr "Argentina"
+
+#: amazon-gutenberg-block/dist/index.js:2
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/components/products_selected.js:217
+#: amazon-gutenberg-block/src/edit.js:545
+#: amazon-gutenberg-block/src/edit.js:783
+#: mercado-gutenberg-block/dist/index.js:1
+#, fuzzy
+msgid "ASIN"
+msgstr "ASIN"
+
+#: src/Localization/AdminTranslations.php:268
+#, fuzzy
+msgid ""
+"ASIN is a unique 10-digit code Amazon assigns to products in its catalog. "
+"You can find it on the product detail page."
+msgstr ""
+"ASIN is a unique 10-digit code Amazon assigns to products in its catalog. "
+"You can find it on the product detail page."
+
+#: src/Localization/Messages.php:20 amazon-gutenberg-block/dist/index.js:2
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/components/products_selected.js:105
+#: amazon-gutenberg-block/src/components/product_selector.js:65
+#: amazon-gutenberg-block/src/components/product_selector_multiple.js:66
+#: mercado-gutenberg-block/dist/index.js:1
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "ASIN validation failed. Please check entered product ASIN!"
+msgstr "ASIN validation failed. Please check entered product ASIN!"
+
+#. translators: %s: PHP version
+#: hostinger-affiliate-plugin.php:103
+#, fuzzy
+msgid "Attention:"
+msgstr "Attention:"
+
+#: src/Localization/AdminTranslations.php:279
+#, fuzzy
+msgid "Australia"
+msgstr "Australia"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/components/product_list_type_selector.js:38
+#: amazon-gutenberg-block/src/edit.js:625
+#, fuzzy
+msgid "Automatically based on best-sellers"
+msgstr "Automatically based on best-sellers"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/components/product_list_bestsellers.js:80
+#, fuzzy
+msgid "Automatically generate product list"
+msgstr "Automatically generate product list"
+
+#: src/Localization/AdminTranslations.php:152
+#, fuzzy
+msgid "Back"
+msgstr "Back"
+
+#: src/Localization/AdminTranslations.php:280
+#, fuzzy
+msgid "Belgium"
+msgstr "Belgium"
+
+#. translators: %d: bestseller place
+#: src/Shortcodes/templates/lists/horizontal-cards.php:20
+#: src/Shortcodes/templates/lists/list-with-description.php:16
+#: src/Shortcodes/templates/lists/simplified-list.php:37
+#, fuzzy, php-format
+msgid "Bestseller #%d"
+msgstr "Bestseller #%d"
+
+#: src/Localization/AdminTranslations.php:281
+#, fuzzy
+msgid "Brazil"
+msgstr "Brazil"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:938
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Buy button"
+msgstr "Buy button"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:380
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Buy button overwrite enabled?"
+msgstr "Buy button overwrite enabled?"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:392
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Buy button text"
+msgstr "Buy button text"
+
+#: src/Models/Product.php:262
+#, fuzzy
+msgid "Buy now"
+msgstr "Buy now"
+
+#: src/Models/Product.php:266
+#, fuzzy
+msgid "Buy on Amazon"
+msgstr "Buy on Amazon"
+
+#: src/Localization/AdminTranslations.php:283
+#, fuzzy
+msgid "Canada"
+msgstr "Canada"
+
+#: src/Localization/AdminTranslations.php:205 src/Setup/Blocks.php:248
+#, fuzzy
+msgid "Cancel"
+msgstr "Cancel"
+
+#: amazon-gutenberg-block/dist/index.js:1
+#: amazon-gutenberg-block/src/components/selected_display_type.js:32
+#: mercado-gutenberg-block/dist/index.js:1
+#, fuzzy
+msgid "Change main layout"
+msgstr "Change main layout"
+
+#: src/Localization/AdminTranslations.php:151
+#, fuzzy
+msgid ""
+"Check out our quick guide for tips on how to start using this plugin and "
+"start earning."
+msgstr ""
+"Check out our quick guide for tips on how to start using this plugin and "
+"start earning."
+
+#: src/Setup/Blocks.php:206
+#, fuzzy
+msgid "Check your search term and try again"
+msgstr "Check your search term and try again"
+
+#: src/Localization/AdminTranslations.php:64
+#, fuzzy
+msgid "Choose Amazon region ..."
+msgstr "Choose Amazon region ..."
+
+#: src/Localization/AdminTranslations.php:105
+#, fuzzy
+msgid ""
+"Choose any template for your needs  – all of them are integrated with the "
+"Gutenberg editor."
+msgstr ""
+"Choose any template for your needs – all of them are integrated with the "
+"Gutenberg editor."
+
+#: src/Localization/AdminTranslations.php:35
+#: src/Localization/AdminTranslations.php:47
+#, fuzzy
+msgid ""
+"Choose between a single product card, multiple product list, or comparison "
+"table."
+msgstr ""
+"Choose between a single product card, multiple product list, or comparison "
+"table."
+
+#: amazon-gutenberg-block/dist/index.js:4
+#: amazon-gutenberg-block/src/edit.js:1049
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Choose how the product block will look like in your post"
+msgstr "Choose how the product block will look like in your post"
+
+#: src/Localization/AdminTranslations.php:29
+#: src/Localization/AdminTranslations.php:41
+#, fuzzy
+msgid "Choose how to display products"
+msgstr "Choose how to display products"
+
+#: src/Localization/AdminTranslations.php:169
+#, fuzzy
+msgid "Choose the layout for the product(s) block"
+msgstr "Choose the layout for the product(s) block"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/components/product_list_bestsellers.js:24
+#: amazon-gutenberg-block/src/components/product_selector_multiple.js:239
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Choose the layout of your product list"
+msgstr "Choose the layout of your product list"
+
+#: src/Localization/AdminTranslations.php:259
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/views/TableConfiguration.jsx:54
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Choose the table configuration"
+msgstr "Choose the table configuration"
+
+#: src/Localization/AdminTranslations.php:136
+#, fuzzy
+#| msgid "Choose which products to compare and set up your table’s rows."
+msgid "Choose which products to compare and set up your table's rows."
+msgstr "Choose which products to compare and set up your table’s rows."
+
+#: src/Localization/AdminTranslations.php:204
+#, fuzzy
+msgid "Close"
+msgstr "Close"
+
+#: src/Localization/AdminTranslations.php:132
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/components/DisplayTypeSelector.jsx:41
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Coming soon"
+msgstr "Coming soon"
+
+#: src/Localization/AdminTranslations.php:112
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:325
+#: amazon-gutenberg-block/src/edit.js:1002
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Comparison Table"
+msgstr "Comparison Table"
+
+#: src/Localization/AdminTranslations.php:124
+#, fuzzy
+msgid "Comparison tables"
+msgstr "Comparison tables"
+
+#: src/Localization/AdminTranslations.php:138
+#, fuzzy
+msgid "Configure"
+msgstr "Configure"
+
+#: src/Setup/Blocks.php:254
+#, fuzzy
+msgid "Confirm selection"
+msgstr "Confirm selection"
+
+#: src/Localization/AdminTranslations.php:81
+#, fuzzy
+msgid "Connect"
+msgstr "Connect"
+
+#: src/Localization/AdminTranslations.php:79
+#, fuzzy
+msgid "Connect Amazon account"
+msgstr "Connect Amazon account"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:519
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Connect Now"
+msgstr "Connect Now"
+
+#: src/Localization/AdminTranslations.php:103
+#, fuzzy
+msgid "Connect With Your Amazon Account"
+msgstr "Connect With Your Amazon Account"
+
+#: src/Localization/AdminTranslations.php:18
+#: src/Localization/AdminTranslations.php:95
+#, fuzzy
+msgid "Connect Your Amazon Account"
+msgstr "Connect Your Amazon Account"
+
+#: src/Localization/AdminTranslations.php:92
+#, fuzzy
+msgid "Connect your Amazon Associates Account"
+msgstr "Connect your Amazon Associates Account"
+
+#: src/Localization/AdminTranslations.php:15
+#, fuzzy
+#| msgid "Connect  your Amazon Associates Account"
+msgid "Connect your Amazon Associates account"
+msgstr "Connect your Amazon Associates Account"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:498
+#, fuzzy
+msgid "Connect Your Amazon Partnership Account"
+msgstr "Connect Your Amazon Partnership Account"
+
+#: src/Localization/AdminTranslations.php:51
+#: src/Localization/AdminTranslations.php:84
+#, fuzzy
+msgid "Connected"
+msgstr "Connected"
+
+#: src/Localization/AdminTranslations.php:86
+#, fuzzy
+msgid "Connected to Partner ID:"
+msgstr "Connected to Partner ID:"
+
+#: src/Errors/AmazonApiError.php:41 src/Errors/AmazonApiError.php:91
+#, fuzzy
+msgid "Contact Hostinger support for further assistance."
+msgstr "Contact Hostinger support for further assistance."
+
+#: src/Localization/AdminTranslations.php:203
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/components/product_list_bestsellers.js:53
+#: amazon-gutenberg-block/src/components/product_selector_multiple.js:210
+#: amazon-gutenberg-block/src/views/TableConfiguration.jsx:64
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Continue"
+msgstr "Continue"
+
+#: src/Localization/AdminTranslations.php:137
+#, fuzzy
+msgid "Copied successfully!"
+msgstr "Copied successfully!"
+
+#: amazon-gutenberg-block/dist/index.js:2
+#: amazon-gutenberg-block/src/components/products_selected.js:162
+#: mercado-gutenberg-block/dist/index.js:1
+#, fuzzy
+msgid "Copied to clipboard!"
+msgstr "Copied to clipboard!"
+
+#: amazon-gutenberg-block/dist/index.js:2
+#: amazon-gutenberg-block/src/components/products_selected.js:260
+#: mercado-gutenberg-block/dist/index.js:1
+#, fuzzy
+msgid "Copy to clipboard"
+msgstr "Copy to clipboard"
+
+#. translators: %s: ASIN helper page URL
+#: amazon-gutenberg-block/dist/index.js:2
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/components/product_selector.js:148
+#: amazon-gutenberg-block/src/components/product_selector_multiple.js:184
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy, js-format
+msgid ""
+"Copy-paste Amazon product ASIN. <a href=\"%s\" target=\"_blank\">Where to "
+"find it?</a>"
+msgstr ""
+"Copy-paste Amazon product ASIN. <a href=\"%s\" target=\"_blank\">Where to "
+"find it?</a>"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:369
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Count of items to show in list."
+msgstr "Count of items to show in list."
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:270
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Count of list items in product description."
+msgstr "Count of list items in product description."
+
+#: src/Localization/AdminTranslations.php:62
+#, fuzzy
+msgid "Country"
+msgstr "Country"
+
+#: src/Localization/AdminTranslations.php:87
+#: src/Localization/AdminTranslations.php:165
+#: src/Localization/AdminTranslations.php:177
+#, fuzzy
+msgid "Create a new post"
+msgstr "Create a new post"
+
+#: src/Localization/AdminTranslations.php:27
+#: src/Localization/AdminTranslations.php:39
+#: src/Localization/AdminTranslations.php:303
+#, fuzzy
+msgid "Create a post"
+msgstr "Create a post"
+
+#: src/Localization/AdminTranslations.php:301
+#, fuzzy
+msgid "Create a post to start promoting products"
+msgstr "Create a post to start promoting products"
+
+#: src/Localization/AdminTranslations.php:123
+#: src/Localization/AdminTranslations.php:125
+#, fuzzy
+msgid "Create and manage your comparison tables."
+msgstr "Create and manage your comparison tables."
+
+#. Description of the plugin
+#: hostinger-affiliate-plugin.php
+#, fuzzy
+msgid ""
+"Create and promote products using affiliate links from different "
+"marketplaces. Easily manage and display affiliate products on your site."
+msgstr ""
+"Create and promote products using affiliate links from different "
+"marketplaces. Easily manage and display affiliate products on your site."
+
+#: src/Localization/AdminTranslations.php:53
+#, fuzzy
+msgid "Create post"
+msgstr "Create post"
+
+#: src/Localization/AdminTranslations.php:180
+#, fuzzy
+msgid "Create table"
+msgstr "Create table"
+
+#: src/Localization/AdminTranslations.php:134
+#, fuzzy
+msgid "Create your first comparison table"
+msgstr "Create your first comparison table"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:569
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Custom product title."
+msgstr "Custom product title."
+
+#: src/Localization/AdminTranslations.php:231
+#, fuzzy
+msgid "Date created"
+msgstr "Date created"
+
+#: src/Localization/AdminTranslations.php:206
+#, fuzzy
+msgid "Delete"
+msgstr "Delete"
+
+#: src/Localization/AdminTranslations.php:212
+#, fuzzy
+msgid "Delete product?"
+msgstr "Delete product?"
+
+#: src/Localization/AdminTranslations.php:207
+#, fuzzy
+msgid "Delete table"
+msgstr "Delete table"
+
+#: src/Localization/AdminTranslations.php:211
+#, fuzzy
+msgid "Delete this table?"
+msgstr "Delete this table?"
+
+#: src/Localization/AdminTranslations.php:305
+#, fuzzy
+msgid ""
+"Depending on your country, different marketplaces may be available to you."
+msgstr ""
+"Depending on your country, different marketplaces may be available to you."
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:248
+#: amazon-gutenberg-block/src/edit.js:925
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Description"
+msgstr "Description"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:224
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Description enabled?"
+msgstr "Description enabled?"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:261
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Description Items"
+msgstr "Description Items"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:280
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Description length"
+msgstr "Description length"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:235
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Description overwrite enabled?"
+msgstr "Description overwrite enabled?"
+
+#: src/Localization/AdminTranslations.php:228
+#, fuzzy
+msgid "Determine who will see the table"
+msgstr "Determine who will see the table"
+
+#: src/Localization/AdminTranslations.php:88
+#, fuzzy
+msgid "Disconnect"
+msgstr "Disconnect"
+
+#: src/Localization/AdminTranslations.php:85
+#, fuzzy
+msgid "Disconnected"
+msgstr "Disconnected"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:721
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Display Bestseller #"
+msgstr "Display Bestseller #"
+
+#: amazon-gutenberg-block/dist/index.js:2
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/components/product_list_bestsellers.js:99
+#: amazon-gutenberg-block/src/components/product_selector.js:164
+#: amazon-gutenberg-block/src/components/product_selector_multiple.js:150
+#: amazon-gutenberg-block/src/components/product_selector_multiple.js:202
+#: amazon-gutenberg-block/src/components/product_selector_multiple.js:265
+#: mercado-gutenberg-block/dist/index.js:1
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid ""
+"Don’t worry. You can edit the layout and product in the Block configuration "
+"in the right sidebar anytime."
+msgstr ""
+"Don’t worry. You can edit the layout and product in the Block configuration "
+"in the right sidebar anytime."
+
+#. translators: %s: product asin.
+#: src/Localization/AdminTranslations.php:263
+#, fuzzy, php-format
+msgid "Duplicate ASIN: %s was not added."
+msgstr "Duplicate ASIN: %s was not added."
+
+#: src/Localization/AdminTranslations.php:101
+#, fuzzy
+msgid "Earn Commissions"
+msgstr "Earn Commissions"
+
+#: src/Localization/AdminTranslations.php:142
+#, fuzzy
+msgid "Edit your Amazon API details"
+msgstr "Edit your Amazon API details"
+
+#: src/Localization/AdminTranslations.php:284
+#, fuzzy
+msgid "Egypt"
+msgstr "Egypt"
+
+#: src/Localization/AdminTranslations.php:250
+#, fuzzy
+msgid "Enable at least two products to continue"
+msgstr "Enable at least two products to continue"
+
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Enable Mercado Livre store in settings"
+msgstr "Enable Mercado Livre store in settings"
+
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Enter affiliate url"
+msgstr "Enter affiliate url"
+
+#: amazon-gutenberg-block/dist/index.js:2
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/components/products_selected.js:353
+#: amazon-gutenberg-block/src/components/products_selected.js:361
+#: amazon-gutenberg-block/src/components/product_selector.js:156
+#: amazon-gutenberg-block/src/components/product_selector_multiple.js:193
+#: mercado-gutenberg-block/dist/index.js:1
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Enter ASIN here"
+msgstr "Enter ASIN here"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:548
+#, fuzzy
+msgid "Enter ASIN here..."
+msgstr "Enter ASIN here..."
+
+#: amazon-gutenberg-block/dist/index.js:2
+#: amazon-gutenberg-block/src/components/products_selected.js:352
+#: amazon-gutenberg-block/src/components/products_selected.js:360
+#: mercado-gutenberg-block/dist/index.js:1
+#, fuzzy
+msgid "Enter product ID here"
+msgstr "Enter product ID here"
+
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Enter product ID here..."
+msgstr "Enter product ID here..."
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/components/product_list_bestsellers.js:92
+#, fuzzy
+msgid "Enter product keywords here, example: corsair rgb keyboard"
+msgstr "Enter product keywords here, example: corsair rgb keyboard"
+
+#: src/Localization/AdminTranslations.php:241
+#, fuzzy
+msgid "Enter text label. For example: Best Price"
+msgstr "Enter text label. For example: Best Price"
+
+#: src/Localization/AdminTranslations.php:202
+#, fuzzy
+msgid "Enter your table name"
+msgstr "Enter your table name"
+
+#: amazon-gutenberg-block/dist/index.js:2
+#: amazon-gutenberg-block/src/components/products_selected.js:165
+#: mercado-gutenberg-block/dist/index.js:1
+#, fuzzy
+msgid "Failed to copy!"
+msgstr "Failed to copy!"
+
+#. translators: %s: missing field key name
+#: src/Localization/Messages.php:12
+#, fuzzy, php-format
+msgid "Field %s is empty."
+msgstr "Field %s is empty."
+
+#: src/Localization/AdminTranslations.php:19
+#, fuzzy
+msgid "Fill API details from Amazon Product Advertising dashboard to start"
+msgstr "Fill API details from Amazon Product Advertising dashboard to start"
+
+#: src/Localization/AdminTranslations.php:54
+#, fuzzy
+msgid "Find your API credentials"
+msgstr "Find your API credentials"
+
+#: src/Localization/AdminTranslations.php:154
+#, fuzzy
+msgid "Find your Tracking ID"
+msgstr "Find your Tracking ID"
+
+#: src/Localization/AdminTranslations.php:166
+#, fuzzy
+msgid ""
+"First thing first, you need to create a post. Make sure to create the post "
+"with the specific niche to be more related with your visitors."
+msgstr ""
+"First thing first, you need to create a post. Make sure to create the post "
+"with the specific niche to be more related with your visitors."
+
+#: src/Localization/AdminTranslations.php:94
+#, fuzzy
+msgid ""
+"Follow this step-by-step guide to start earning your affiliate commission in "
+"no time."
+msgstr ""
+"Follow this step-by-step guide to start earning your affiliate commission in "
+"no time."
+
+#: src/Localization/AdminTranslations.php:37
+#: src/Localization/AdminTranslations.php:49
+#, fuzzy
+msgid "For each product, generate and paste your affiliate link."
+msgstr "For each product, generate and paste your affiliate link."
+
+#: src/Localization/AdminTranslations.php:285
+#, fuzzy
+msgid "France"
+msgstr "France"
+
+#: src/Localization/AdminTranslations.php:155
+#, fuzzy
+msgid "General"
+msgstr "General"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:975
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "General Settings"
+msgstr "General Settings"
+
+#: src/Localization/AdminTranslations.php:246
+#, fuzzy
+msgid "General settings"
+msgstr "General settings"
+
+#: src/Localization/AdminTranslations.php:286
+#, fuzzy
+msgid "Germany"
+msgstr "Germany"
+
+#: src/Localization/AdminTranslations.php:114
+#, fuzzy
+msgid "Get Started"
+msgstr "Get Started"
+
+#: src/Localization/AdminTranslations.php:148
+#, fuzzy
+msgid "Get started with our plugin"
+msgstr "Get started with our plugin"
+
+#: src/Localization/AdminTranslations.php:14
+#, fuzzy
+msgid "Getting Started"
+msgstr "Getting Started"
+
+#: src/Localization/AdminTranslations.php:126
+#, fuzzy
+msgid "Getting started"
+msgstr "Getting started"
+
+#: src/Localization/AdminTranslations.php:150
+#, fuzzy
+msgid "Got it"
+msgstr "Got it"
+
+#. translators: %s: Amazon store region
+#: src/Setup/Blocks.php:222
+#, fuzzy, php-format
+msgid "Here you will see products from your store region on <b>%s</b>."
+msgstr "Here you will see products from your store region on <b>%s</b>."
+
+#: src/Setup/Blocks.php:224
+#, fuzzy
+msgid "Here you will see products from your store region."
+msgstr "Here you will see products from your store region."
+
+#: src/Localization/AdminTranslations.php:238
+#, fuzzy
+msgid "Highlight settings"
+msgstr "Highlight settings"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:351
+#: amazon-gutenberg-block/src/edit.js:665
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Horizontal cards"
+msgstr "Horizontal cards"
+
+#. Author of the plugin
+#: hostinger-affiliate-plugin.php
+#, fuzzy
+msgid "Hostinger"
+msgstr "Hostinger"
+
+#: src/Localization/AdminTranslations.php:162
+#, fuzzy
+msgid "Hostinger Academy"
+msgstr "Hostinger Academy"
+
+#: src/Localization/AdminTranslations.php:12
+#, fuzzy
+msgid "Hostinger Affiliate"
+msgstr "Hostinger Affiliate"
+
+#. Plugin Name of the plugin
+#: hostinger-affiliate-plugin.php
+#, fuzzy
+msgid "Hostinger Affiliate Marketing Tools"
+msgstr "Hostinger Affiliate Marketing Tools"
+
+#: amazon-gutenberg-block/dist/index.js:1
+#: amazon-gutenberg-block/dist/index.js:2
+#: amazon-gutenberg-block/src/components/product_selector.js:74
+#: amazon-gutenberg-block/src/components/product_selector.js:143
+#: amazon-gutenberg-block/src/components/product_selector_multiple.js:97
+#: mercado-gutenberg-block/dist/index.js:1
+#, fuzzy
+msgid "How do you want to add the product?"
+msgstr "How do you want to add the product?"
+
+#: amazon-gutenberg-block/dist/index.js:2
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/components/product_list_bestsellers.js:74
+#: amazon-gutenberg-block/src/components/product_list_type_selector.js:17
+#: amazon-gutenberg-block/src/components/product_selector_multiple.js:86
+#: mercado-gutenberg-block/dist/index.js:1
+#, fuzzy
+msgid "How do you want to generate the list of the products?"
+msgstr "How do you want to generate the list of the products?"
+
+#: src/Localization/AdminTranslations.php:178
+#, fuzzy
+msgid "How to create a product listing using our plugin?"
+msgstr "How to create a product listing using our plugin?"
+
+#: src/Localization/AdminTranslations.php:16
+#, fuzzy
+msgid "How to create a product listing with our plugin?"
+msgstr "How to create a product listing with our plugin?"
+
+#: src/Localization/AdminTranslations.php:224
+#, fuzzy
+msgid "How to do that?"
+msgstr "How to do that?"
+
+#: src/Localization/AdminTranslations.php:198
+#, fuzzy
+msgid "How to get your affiliate link"
+msgstr "How to get your affiliate link"
+
+#: src/Localization/AdminTranslations.php:163
+#, fuzzy
+#| msgid ""
+#| "How to Set Up Amazon Affiliate with Hostinger Amazon Affiliate Connector -"
+#| " Step by step guide"
+msgid ""
+"How to Set Up Amazon Affiliate with Hostinger Amazon Affiliate - Step by "
+"step guide"
+msgstr ""
+"How to Set Up Amazon Affiliate with Hostinger Amazon Affiliate Connector - "
+"Step by step guide"
+
+#: src/Localization/AdminTranslations.php:164
+#, fuzzy
+msgid "How to use this plugin?"
+msgstr "How to use this plugin?"
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: hostinger-affiliate-plugin.php
+#, fuzzy
+msgid "https://hostinger.com"
+msgstr "https://hostinger.com"
+
+#: src/Errors/AmazonApiError.php:76
+#, fuzzy
+msgid ""
+"If the problems persists, contact Amazon Associates support for further "
+"assistance."
+msgstr ""
+"If the problems persists, contact Amazon Associates support for further "
+"assistance."
+
+#: src/Errors/AmazonApiError.php:66 src/Errors/AmazonApiError.php:71
+#, fuzzy
+msgid ""
+"If you're still having trouble after checking your settings, contact Amazon "
+"Associates support for further assistance."
+msgstr ""
+"If you're still having trouble after checking your settings, contact Amazon "
+"Associates support for further assistance."
+
+#: src/Localization/AdminTranslations.php:21
+#, fuzzy
+msgid ""
+"In order to get the Amazon API information, you need to log in to your <b>"
+"Amazon Associate</b> account."
+msgstr ""
+"In order to get the Amazon API information, you need to log in to your <b>"
+"Amazon Associate</b> account."
+
+#: src/Localization/AdminTranslations.php:34
+#, fuzzy
+msgid ""
+"In the editor, type '/' or click the '+' icon. Then, select 'Link Amazon "
+"products'."
+msgstr ""
+"In the editor, type '/' or click the '+' icon. Then, select 'Link Amazon "
+"products'."
+
+#: src/Localization/AdminTranslations.php:46
+#, fuzzy
+msgid ""
+"In the editor, type '/' or click the '+' icon. Then, select 'Link Mercado "
+"Livre products'."
+msgstr ""
+"In the editor, type '/' or click the '+' icon. Then, select 'Link Mercado "
+"Livre products'."
+
+#: src/Localization/AdminTranslations.php:287
+#, fuzzy
+msgid "India"
+msgstr "India"
+
+#: src/Errors/AmazonApiError.php:80
+#, fuzzy
+msgid "Input parameter relating to request is invalid or is missing."
+msgstr "Input parameter relating to request is invalid or is missing."
+
+#: src/Localization/AdminTranslations.php:96
+#, fuzzy
+msgid "Insert API code inside the Amazon Product Advertising dashboard."
+msgstr "Insert API code inside the Amazon Product Advertising dashboard."
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/components/product_list_bestsellers.js:85
+#, fuzzy
+msgid "Insert the product keyword, we will show the best-seller products"
+msgstr "Insert the product keyword, we will show the best-seller products"
+
+#: src/Localization/AdminTranslations.php:168
+#, fuzzy
+#| msgid ""
+#| "Inside Block Editor, you can call Hostinger Amazon Affiliate in the block "
+#| "options. You can call it by typing “/” or click the add button in the "
+#| "right side of the paragraph."
+msgid ""
+"Inside Block Editor, you can call Hostinger Amazon Affiliate in the block "
+"options. You can call it by typing \"/\" or click the add button in the "
+"right side of the paragraph."
+msgstr ""
+"Inside Block Editor, you can call Hostinger Amazon Affiliate in the block "
+"options. You can call it by typing “/” or click the add button in the right "
+"side of the paragraph."
+
+#: src/Localization/AdminTranslations.php:209
+#, fuzzy
+msgid "Invalid ASIN"
+msgstr "Invalid ASIN"
+
+#: src/Rest/SettingsRoutes.php:214
+#, fuzzy
+msgid "Invalid locale selected. Please choose a valid locale."
+msgstr "Invalid locale selected. Please choose a valid locale."
+
+#: src/Rest/templates/search-results.php:86
+#: src/Shortcodes/ProductTableShortcode.php:161
+#: src/Shortcodes/templates/lists/horizontal-cards.php:74
+#: src/Shortcodes/templates/lists/list-with-description.php:72
+#: src/Shortcodes/templates/lists/simplified-list.php:66
+#: src/Shortcodes/templates/product-card.php:60
+#, fuzzy
+msgid "Is prime"
+msgstr "Is prime"
+
+#: src/Localization/AdminTranslations.php:288
+#, fuzzy
+msgid "Italy"
+msgstr "Italy"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:360
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Items to show"
+msgstr "Items to show"
+
+#: src/Localization/AdminTranslations.php:289
+#, fuzzy
+msgid "Japan"
+msgstr "Japan"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:766
+#, fuzzy
+msgid "Keywords"
+msgstr "Keywords"
+
+#: src/Localization/AdminTranslations.php:240
+#, fuzzy
+msgid "Label"
+msgstr "Label"
+
+#: src/Localization/AdminTranslations.php:60
+#, fuzzy
+msgid "Language"
+msgstr "Language"
+
+#: src/Localization/AdminTranslations.php:63
+#, fuzzy
+msgid "Language of Preference"
+msgstr "Language of Preference"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:649
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Layout"
+msgstr "Layout"
+
+#: src/Localization/AdminTranslations.php:146
+#, fuzzy
+msgid ""
+"Learn how to create product listings using Hostinger's affiliate plugin – "
+"and start earning commission."
+msgstr ""
+"Learn how to create product listings using Hostinger's affiliate plugin – "
+"and start earning commission."
+
+#: src/Localization/AdminTranslations.php:147
+#, fuzzy
+msgid ""
+"Learn how to use Hostinger's Amazon Affiliate with our tutorials and "
+"documentations"
+msgstr ""
+"Learn how to use Hostinger's Amazon Affiliate with our tutorials and "
+"documentations"
+
+#: src/Localization/AdminTranslations.php:127
+#, fuzzy
+msgid "Learn how to use our affiliate plugin."
+msgstr "Learn how to use our affiliate plugin."
+
+#: src/Localization/AdminTranslations.php:149
+#, fuzzy
+msgid "Learn how to use our plugin"
+msgstr "Learn how to use our plugin"
+
+#: src/Localization/AdminTranslations.php:145
+#, fuzzy
+msgid "Learn more on how to use this plugin"
+msgstr "Learn more on how to use this plugin"
+
+#: src/Localization/AdminTranslations.php:159
+#, fuzzy
+msgid "Leave without saving"
+msgstr "Leave without saving"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/index.js:11
+#, fuzzy
+msgid "Link Amazon product(s)"
+msgstr "Link Amazon product(s)"
+
+#: src/Localization/AdminTranslations.php:99
+#, fuzzy
+msgid "Link Amazon Products"
+msgstr "Link Amazon Products"
+
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Link Mercado Livre products"
+msgstr "Link Mercado Livre products"
+
+#: src/Localization/AdminTranslations.php:83
+#, fuzzy
+#| msgid ""
+#| "Link your Amazon account to your website, start promoting products, and "
+#| "earn rewards."
+msgid ""
+"Link your Amazon account to your website, start promoting products, and earn "
+"rewards. No API key required."
+msgstr ""
+"Link your Amazon account to your website, start promoting products, and earn "
+"rewards."
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:341
+#: amazon-gutenberg-block/src/edit.js:657
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "List with description"
+msgstr "List with description"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:899
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Lists"
+msgstr "Lists"
+
+#: src/Localization/AdminTranslations.php:20
+#, fuzzy
+msgid "Log in to Amazon Associate dashboard"
+msgstr "Log in to Amazon Associate dashboard"
+
+#: src/Localization/AdminTranslations.php:22
+#, fuzzy
+msgid "Login"
+msgstr "Login"
+
+#: src/Errors/AmazonApiError.php:64
+#, fuzzy
+msgid ""
+"Looks like there's a configuration issue with your Amazon Associates account."
+" The access key you provided is not linked to a primary store in your "
+"approved Amazon Associates account. To fix this, head over to Associate "
+"Central and check your account settings. Make sure the access key you're "
+"using is associated with a primary store that's been approved by Amazon "
+"Associates."
+msgstr ""
+"Looks like there's a configuration issue with your Amazon Associates account."
+" The access key you provided is not linked to a primary store in your "
+"approved Amazon Associates account. To fix this, head over to Associate "
+"Central and check your account settings. Make sure the access key you're "
+"using is associated with a primary store that's been approved by Amazon "
+"Associates."
+
+#: src/Errors/AmazonApiError.php:94
+#, fuzzy
+msgid ""
+"Looks like there's a configuration issue with your Amazon Associates account."
+" The access key you provided is not valid. To fix this, head over to "
+"Associate Central and check your account settings."
+msgstr ""
+"Looks like there's a configuration issue with your Amazon Associates account."
+" The access key you provided is not valid. To fix this, head over to "
+"Associate Central and check your account settings."
+
+#: src/Errors/AmazonApiError.php:69
+#, fuzzy
+msgid ""
+"Looks like there's a configuration issue with your Amazon Associates account."
+" The partner tag you provided is not linked to the access key you’re using. "
+"To fix this, head over to Associate Central and check your account settings. "
+"Make sure the partner tag you're using is associated with a valid store in "
+"your Amazon Associates account for the requested marketplace."
+msgstr ""
+"Looks like there's a configuration issue with your Amazon Associates account."
+" The partner tag you provided is not linked to the access key you’re using. "
+"To fix this, head over to Associate Central and check your account settings. "
+"Make sure the partner tag you're using is associated with a valid store in "
+"your Amazon Associates account for the requested marketplace."
+
+#: src/Errors/AmazonApiError.php:96
+#, fuzzy
+msgid ""
+"Make sure the access key you're using is correct. If you're still having "
+"trouble after checking your settings, contact Amazon Associates support for "
+"further assistance."
+msgstr ""
+"Make sure the access key you're using is correct. If you're still having "
+"trouble after checking your settings, contact Amazon Associates support for "
+"further assistance."
+
+#: src/Localization/AdminTranslations.php:131
+#, fuzzy
+msgid "Manage"
+msgstr "Manage"
+
+#: src/Localization/AdminTranslations.php:17
+#, fuzzy
+msgid "Manage marketplaces"
+msgstr "Manage marketplaces"
+
+#: src/Localization/AdminTranslations.php:139
+#, fuzzy
+msgid "Manage table"
+msgstr "Manage table"
+
+#: src/Localization/AdminTranslations.php:116
+#, fuzzy
+msgid "Manage your Amazon API and other configurations"
+msgstr "Manage your Amazon API and other configurations"
+
+#: src/Localization/AdminTranslations.php:129
+#: src/Localization/AdminTranslations.php:187
+#, fuzzy
+msgid "Manage your Amazon API and other settings."
+msgstr "Manage your Amazon API and other settings."
+
+#: amazon-gutenberg-block/dist/index.js:2
+#: amazon-gutenberg-block/src/components/product_selector_multiple.js:92
+#: amazon-gutenberg-block/src/components/product_selector_multiple.js:172
+#: mercado-gutenberg-block/dist/index.js:1
+#, fuzzy
+msgid "Manually add the products"
+msgstr "Manually add the products"
+
+#: src/Localization/AdminTranslations.php:110
+#, fuzzy
+msgid "Marketplace availability by country"
+msgstr "Marketplace availability by country"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:293
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Maximum count of characters for each product description list item."
+msgstr "Maximum count of characters for each product description list item."
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:197
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Maximum count of characters for the product title."
+msgstr "Maximum count of characters for the product title."
+
+#: src/Localization/AdminTranslations.php:26
+#: src/Localization/AdminTranslations.php:153
+#: src/Localization/AdminTranslations.php:237
+#, fuzzy
+msgid "Menu"
+msgstr "Menu"
+
+#: src/Localization/AdminTranslations.php:71
+#, fuzzy
+msgid "Mercado Livre"
+msgstr "Mercado Livre"
+
+#: src/Localization/AdminTranslations.php:73
+#, fuzzy
+msgid "Mercado Livre Partner"
+msgstr "Mercado Livre Partner"
+
+#: src/Localization/AdminTranslations.php:111
+#, fuzzy
+msgid "Mercado Livre Partner settings"
+msgstr "Mercado Livre Partner settings"
+
+#: src/Localization/AdminTranslations.php:290
+#, fuzzy
+msgid "Mexico"
+msgstr "Mexico"
+
+#: src/Localization/AdminTranslations.php:267
+#, fuzzy
+msgid "More information"
+msgstr "More information"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/components/product_selector_multiple.js:195
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Multiple ASIN values can be separated by comma"
+msgstr "Multiple ASIN values can be separated by comma"
+
+#: amazon-gutenberg-block/dist/index.js:2
+#: amazon-gutenberg-block/src/components/products_selected.js:382
+#: mercado-gutenberg-block/dist/index.js:1
+#, fuzzy
+msgid ""
+"Multiple ASIN values can be separated by comma. Press Enter to save changes."
+msgstr ""
+"Multiple ASIN values can be separated by comma. Press Enter to save changes."
+
+#: amazon-gutenberg-block/dist/index.js:2
+#: amazon-gutenberg-block/src/components/products_selected.js:381
+#: mercado-gutenberg-block/dist/index.js:1
+#, fuzzy
+msgid ""
+"Multiple product id values can be separated by comma. Press Enter to save "
+"changes."
+msgstr ""
+"Multiple product id values can be separated by comma. Press Enter to save "
+"changes."
+
+#: src/Localization/AdminTranslations.php:108
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:315
+#: amazon-gutenberg-block/src/edit.js:994
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Multiple Product List"
+msgstr "Multiple Product List"
+
+#: src/Localization/AdminTranslations.php:277
+#, fuzzy
+msgid "Name"
+msgstr "Name"
+
+#: src/Localization/AdminTranslations.php:253
+#, fuzzy
+msgid "Name field not added to all product data rows."
+msgstr "Name field not added to all product data rows."
+
+#: src/Localization/AdminTranslations.php:291
+#, fuzzy
+msgid "Netherlands"
+msgstr "Netherlands"
+
+#: src/Localization/AdminTranslations.php:120
+#, fuzzy
+msgid "New comparison table"
+msgstr "New comparison table"
+
+#: src/Localization/AdminTranslations.php:182
+#, fuzzy
+msgid "New table"
+msgstr "New table"
+
+#: src/Shortcodes/templates/product-list.php:28
+#, fuzzy
+msgid "No layout selected."
+msgstr "No layout selected."
+
+#: src/Localization/AdminTranslations.php:260
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/components/ui/List.jsx:13
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "No matching options"
+msgstr "No matching options"
+
+#: src/Localization/AdminTranslations.php:220
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/components/ui/Dropdown.jsx:48
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "No options"
+msgstr "No options"
+
+#: src/Setup/Blocks.php:203
+#, fuzzy
+msgid "No products found"
+msgstr "No products found"
+
+#: amazon-gutenberg-block/dist/index.js:2
+#: amazon-gutenberg-block/src/components/products_selected.js:178
+#: mercado-gutenberg-block/dist/index.js:1
+#, fuzzy
+msgid "No products selected"
+msgstr "No products selected"
+
+#: src/Errors/AmazonApiError.php:99 src/Rest/ItemsRoutes.php:67
+#, fuzzy
+msgid "No results found."
+msgstr "No results found."
+
+#: src/Localization/AdminTranslations.php:304
+#, fuzzy
+msgid "Not now"
+msgstr "Not now"
+
+#: src/Localization/AdminTranslations.php:133
+#, fuzzy
+msgid "Nothing found"
+msgstr "Nothing found"
+
+#: src/Localization/AdminTranslations.php:69
+#, fuzzy
+msgid ""
+"Once you remove it, fetching products from this marketplace in WordPress "
+"will be turned off. Your existing product listings won\\’t be affected. You "
+"can re-add this marketplace anytime."
+msgstr ""
+"Once you remove it, fetching products from this marketplace in WordPress "
+"will be turned off. Your existing product listings won\\’t be affected. You "
+"can re-add this marketplace anytime."
+
+#: src/Localization/AdminTranslations.php:175
+#, fuzzy
+msgid "Open full guide"
+msgstr "Open full guide"
+
+#: src/Localization/AdminTranslations.php:117
+#, fuzzy
+msgid "Open guide"
+msgstr "Open guide"
+
+#: src/Localization/AdminTranslations.php:55
+#, fuzzy
+msgid "Optional"
+msgstr "Optional"
+
+#: src/Errors/AmazonApiError.php:53 amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:426
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "OR"
+msgstr "OR"
+
+#: src/Localization/AdminTranslations.php:208
+#: amazon-gutenberg-block/dist/index.js:1
+#: amazon-gutenberg-block/dist/index.js:2
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/components/product_list_type_selector.js:42
+#: amazon-gutenberg-block/src/components/product_selector.js:105
+#: amazon-gutenberg-block/src/components/product_selector_multiple.js:128
+#: amazon-gutenberg-block/src/views/TableConfiguration.jsx:69
+#: mercado-gutenberg-block/dist/index.js:1
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "or"
+msgstr "or"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:254
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Overwrite product description"
+msgstr "Overwrite product description"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:241
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Overwrite product description?"
+msgstr "Overwrite product description?"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:217
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Overwrite product title?"
+msgstr "Overwrite product title?"
+
+#: src/Localization/AdminTranslations.php:36
+#, fuzzy
+msgid "Paste the ASIN code or type to search for products you want to promote."
+msgstr ""
+"Paste the ASIN code or type to search for products you want to promote."
+
+#: src/Localization/AdminTranslations.php:48
+#, fuzzy
+msgid ""
+"Paste the Product ID or type to search for products you want to promote."
+msgstr ""
+"Paste the Product ID or type to search for products you want to promote."
+
+#: src/Localization/AdminTranslations.php:276
+#, fuzzy
+msgid "Paste the shortcode in Block Editor where you want the table to appear."
+msgstr ""
+"Paste the shortcode in Block Editor where you want the table to appear."
+
+#: src/Localization/AdminTranslations.php:31
+#: src/Localization/AdminTranslations.php:43
+#: src/Localization/AdminTranslations.php:197
+#, fuzzy
+msgid "Paste your affiliate link"
+msgstr "Paste your affiliate link"
+
+#: src/Shortcodes/ShortcodeManager.php:56
+#, fuzzy
+msgid "Please choose display type!"
+msgstr "Please choose display type!"
+
+#: src/Localization/AdminTranslations.php:184
+#, fuzzy
+msgid "Please enter a keyword for search!"
+msgstr "Please enter a keyword for search!"
+
+#: src/Shortcodes/ProductListShortcode.php:113
+#, fuzzy
+#| msgid "Please enter keywords!"
+msgid "Please enter keyword(-s)!"
+msgstr "Please enter keywords!"
+
+#: src/Shortcodes/ProductCardShortcode.php:88
+#: src/Shortcodes/ProductListShortcode.php:125
+#, fuzzy
+msgid "Please enter product(-s) ASIN(-s)!"
+msgstr "Please enter product(-s) ASIN(-s)!"
+
+#: amazon-gutenberg-block/dist/index.js:2
+#: amazon-gutenberg-block/src/components/products_selected.js:59
+#: mercado-gutenberg-block/dist/index.js:1
+#, fuzzy
+msgid "Please provide affiliate URLs for all products"
+msgstr "Please provide affiliate URLs for all products"
+
+#: src/Localization/AdminTranslations.php:292
+#, fuzzy
+msgid "Poland"
+msgstr "Poland"
+
+#: src/Localization/AdminTranslations.php:266
+#: src/Repositories/TableRepository.php:298
+#, fuzzy
+msgid "Price"
+msgstr "Price"
+
+#: src/Repositories/TableRepository.php:299
+#, fuzzy
+msgid "Prime Status"
+msgstr "Prime Status"
+
+#: src/Setup/Blocks.php:238
+#, fuzzy
+msgid "product"
+msgstr "product"
+
+#: src/Localization/AdminTranslations.php:200
+#, fuzzy
+msgid "Product data"
+msgstr "Product data"
+
+#: src/Localization/AdminTranslations.php:118
+#: amazon-gutenberg-block/dist/index.js:2
+#: amazon-gutenberg-block/src/components/products_selected.js:217
+#: mercado-gutenberg-block/dist/index.js:1
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Product ID"
+msgstr "Product ID"
+
+#: src/Localization/AdminTranslations.php:195
+#: amazon-gutenberg-block/dist/index.js:2
+#: amazon-gutenberg-block/src/components/products_selected.js:241
+#: amazon-gutenberg-block/src/components/products_selected.js:245
+#: mercado-gutenberg-block/dist/index.js:1
+#, fuzzy
+msgid "Product URL"
+msgstr "Product URL"
+
+#: src/Localization/AdminTranslations.php:274
+#, fuzzy
+msgid "Product visible"
+msgstr "Product visible"
+
+#: src/Localization/AdminTranslations.php:270
+#, fuzzy
+msgid "Products"
+msgstr "Products"
+
+#: src/Setup/Blocks.php:239
+#, fuzzy
+msgid "products"
+msgstr "products"
+
+#: src/Shortcodes/ProductCardShortcode.php:98
+#: src/Shortcodes/ProductListShortcode.php:136
+#, fuzzy
+msgid "Products not fetched from DB and/or API. Please check debug logs."
+msgstr "Products not fetched from DB and/or API. Please check debug logs."
+
+#. translators: %s: Amazon store region
+#: src/Setup/Blocks.php:188
+#, fuzzy, php-format
+msgid ""
+"Products that shown in here is from your store region (%1$s). You can change "
+"store region in <a href=\"%2$s\">Settings page</a>."
+msgstr ""
+"Products that shown in here is from your store region (%1$s). You can change "
+"store region in <a href=\"%2$s\">Settings page</a>."
+
+#: src/Localization/AdminTranslations.php:194
+#, fuzzy
+msgid "Products to be compared"
+msgstr "Products to be compared"
+
+#: src/Localization/AdminTranslations.php:233
+#, fuzzy
+msgid "Publish"
+msgstr "Publish"
+
+#: src/Localization/AdminTranslations.php:32
+#: src/Localization/AdminTranslations.php:44
+#: src/Localization/AdminTranslations.php:173
+#, fuzzy
+msgid "Publish the post"
+msgstr "Publish the post"
+
+#: src/Localization/AdminTranslations.php:230
+#, fuzzy
+msgid "Published"
+msgstr "Published"
+
+#: src/Localization/AdminTranslations.php:107
+#, fuzzy
+msgid "Put focus on one product only."
+msgstr "Put focus on one product only."
+
+#: src/Localization/AdminTranslations.php:225
+#, fuzzy
+msgid "Quick way to add this table inside the Block Editor."
+msgstr "Quick way to add this table inside the Block Editor."
+
+#: src/Localization/AdminTranslations.php:176
+#, fuzzy
+msgid "Read full documentation"
+msgstr "Read full documentation"
+
+#: src/Localization/AdminTranslations.php:74
+#, fuzzy
+msgid "Remove"
+msgstr "Remove"
+
+#: src/Localization/AdminTranslations.php:67
+#, fuzzy
+msgid "Remove Amazon?"
+msgstr "Remove Amazon?"
+
+#: src/Localization/AdminTranslations.php:239
+#, fuzzy
+msgid "Remove highlight"
+msgstr "Remove highlight"
+
+#: src/Localization/AdminTranslations.php:68
+#, fuzzy
+msgid "Remove Mercado Livre?"
+msgstr "Remove Mercado Livre?"
+
+#: src/Errors/AmazonApiError.php:102
+#, fuzzy
+msgid "Request to Amazon API failed."
+msgstr "Request to Amazon API failed."
+
+#: src/Localization/AdminTranslations.php:244
+#, fuzzy
+msgid "Row data"
+msgstr "Row data"
+
+#: src/Localization/AdminTranslations.php:271
+#, fuzzy
+msgid "Rows"
+msgstr "Rows"
+
+#: src/Localization/AdminTranslations.php:294
+#, fuzzy
+msgid "Saudi Arabia"
+msgstr "Saudi Arabia"
+
+#: src/Localization/AdminTranslations.php:80
+#, fuzzy
+msgid "Save"
+msgstr "Save"
+
+#: src/Localization/AdminTranslations.php:160
+#, fuzzy
+msgid "Save & leave"
+msgstr "Save & leave"
+
+#: src/Localization/AdminTranslations.php:156
+#: src/Localization/AdminTranslations.php:245
+#, fuzzy
+msgid "Save changes"
+msgstr "Save changes"
+
+#: src/Localization/AdminTranslations.php:157
+#, fuzzy
+msgid "Save changes?"
+msgstr "Save changes?"
+
+#: src/Localization/AdminTranslations.php:188 src/Setup/Blocks.php:179
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Search"
+msgstr "Search"
+
+#: src/Localization/AdminTranslations.php:100
+#, fuzzy
+msgid ""
+"Search for <b>Link to Amazon Products</b> in Gutenberg Blocks, find the "
+"product(s) you want to add, and publish the post."
+msgstr ""
+"Search for <b>Link to Amazon Products</b> in Gutenberg Blocks, find the "
+"product(s) you want to add, and publish the post."
+
+#: src/Setup/Blocks.php:217
+#, fuzzy
+msgid "Search for product name that you want to add to your blog post."
+msgstr "Search for product name that you want to add to your blog post."
+
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Search for products or enter a product ID"
+msgstr "Search for products or enter a product ID"
+
+#: src/Localization/AdminTranslations.php:243
+#, fuzzy
+msgid "Search for products or enter Product ID"
+msgstr "Search for products or enter Product ID"
+
+#: src/Localization/AdminTranslations.php:242
+#, fuzzy
+msgid "Search for products or enter the ASIN code"
+msgstr "Search for products or enter the ASIN code"
+
+#: src/Localization/AdminTranslations.php:221
+#: amazon-gutenberg-block/dist/index.js:1
+#: amazon-gutenberg-block/dist/index.js:2
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/components/product_list_type_selector.js:55
+#: amazon-gutenberg-block/src/components/product_selector.js:119
+#: amazon-gutenberg-block/src/components/product_selector_multiple.js:142
+#: amazon-gutenberg-block/src/edit.js:632
+#: mercado-gutenberg-block/dist/index.js:1
+#, fuzzy
+msgid "Search for the product in Amazon"
+msgstr "Search for the product in Amazon"
+
+#: src/Setup/Blocks.php:200 src/Setup/Blocks.php:211
+#, fuzzy
+msgid "Search icon"
+msgstr "Search icon"
+
+#: src/Setup/Blocks.php:177
+#, fuzzy
+msgid "Search product name ..."
+msgstr "Search product name ..."
+
+#: src/Localization/AdminTranslations.php:183
+#, fuzzy
+msgid "Search your table collections"
+msgstr "Search your table collections"
+
+#: src/Setup/Blocks.php:214
+#, fuzzy
+msgid "Searched products will appear here"
+msgstr "Searched products will appear here"
+
+#: src/Localization/AdminTranslations.php:59
+#, fuzzy
+msgid "Secret key"
+msgstr "Secret key"
+
+#: src/Localization/AdminTranslations.php:78
+#, fuzzy
+msgid "Secret key contains of numbers, letters and special characters"
+msgstr "Secret key contains of numbers, letters and special characters"
+
+#: src/Localization/AdminTranslations.php:77
+#, fuzzy
+msgid "Secret key must be 40 characters long"
+msgstr "Secret key must be 40 characters long"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/components/DisplayTypeSelector.jsx:42
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Select"
+msgstr "Select"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:977
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Select A Display Type"
+msgstr "Select A Display Type"
+
+#: src/Localization/AdminTranslations.php:25
+#, fuzzy
+msgid "Select a marketplace you’ll use to promote products"
+msgstr "Select a marketplace you’ll use to promote products"
+
+#: src/Setup/Blocks.php:234
+#, fuzzy
+msgid "Select at least 2 products to continue"
+msgstr "Select at least 2 products to continue"
+
+#: src/Localization/AdminTranslations.php:61
+#, fuzzy
+msgid "Select at least one provider"
+msgstr "Select at least one provider"
+
+#: src/Localization/AdminTranslations.php:56
+#, fuzzy
+msgid "Select country first to find matching tracking ID"
+msgstr "Select country first to find matching tracking ID"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:613
+#, fuzzy
+msgid "Select How To Display Products"
+msgstr "Select How To Display Products"
+
+#: src/Localization/AdminTranslations.php:215
+#, fuzzy
+msgid "Select your country"
+msgstr "Select your country"
+
+#: src/Setup/Blocks.php:240 amazon-gutenberg-block/dist/index.js:2
+#: amazon-gutenberg-block/src/components/products_selected.js:182
+#: mercado-gutenberg-block/dist/index.js:1
+#, fuzzy
+msgid "selected"
+msgstr "selected"
+
+#: src/Localization/AdminTranslations.php:115
+#: src/Localization/AdminTranslations.php:128
+#, fuzzy
+msgid "Settings"
+msgstr "Settings"
+
+#: src/Localization/AdminTranslations.php:226
+#, fuzzy
+msgid "Shortcode"
+msgstr "Shortcode"
+
+#: src/Localization/AdminTranslations.php:143
+#, fuzzy
+msgid "Shortcode copied!"
+msgstr "Shortcode copied!"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:228
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Show product description?"
+msgstr "Show product description?"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:346
+#: amazon-gutenberg-block/src/edit.js:661
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Simplified list"
+msgstr "Simplified list"
+
+#: src/Localization/AdminTranslations.php:293
+#, fuzzy
+msgid "Singapore"
+msgstr "Singapore"
+
+#: src/Localization/AdminTranslations.php:106
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:305
+#: amazon-gutenberg-block/src/edit.js:989
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Single Product Card"
+msgstr "Single Product Card"
+
+#: src/Localization/AdminTranslations.php:119
+#, fuzzy
+msgid "Something went wrong"
+msgstr "Something went wrong"
+
+#: src/Rest/TableRoutes.php:207
+#, fuzzy
+msgid "Sorry, table does not exists."
+msgstr "Sorry, table does not exists."
+
+#: src/Rest/TableRoutes.php:29 src/Rest/TableRoutes.php:180
+#: src/Rest/TableRoutes.php:241
+#, fuzzy
+msgid "Sorry, table id missing"
+msgstr "Sorry, table id missing"
+
+#: src/Rest/ItemsRoutes.php:47 src/Rest/ItemsRoutes.php:123
+#: src/Rest/TableRoutes.php:153 src/Rest/TableRoutes.php:194
+#, fuzzy
+msgid "Sorry, there are validation errors."
+msgstr "Sorry, there are validation errors."
+
+#: src/Api/Amazon/ProxyApi/Client.php:66 src/Api/Mercado/Client.php:83
+#: src/Api/Mercado/ClientMercado.php:69
+#, fuzzy
+msgid "Sorry, there was a problem with request."
+msgstr "Sorry, there was a problem with request."
+
+#: src/Rest/SettingsRoutes.php:192 src/Rest/SettingsRoutes.php:226
+#, fuzzy
+msgid "Sorry, you are not allowed to do that."
+msgstr "Sorry, you are not allowed to do that."
+
+#: src/Localization/AdminTranslations.php:295
+#, fuzzy
+msgid "Spain"
+msgstr "Spain"
+
+#: src/Localization/AdminTranslations.php:93
+#, fuzzy
+msgid "Start Earning in Four Easy Steps"
+msgstr "Start Earning in Four Easy Steps"
+
+#: src/Localization/AdminTranslations.php:91
+#, fuzzy
+msgid "Start Earning Now"
+msgstr "Start Earning Now"
+
+#: src/Localization/AdminTranslations.php:234
+#, fuzzy
+msgid "Status"
+msgstr "Status"
+
+#: src/Localization/AdminTranslations.php:296
+#, fuzzy
+msgid "Sweden"
+msgstr "Sweden"
+
+#: src/Setup/Cpts.php:40
+#, fuzzy
+msgid "Table"
+msgstr "Table"
+
+#: src/Repositories/TableRepository.php:279
+#, fuzzy
+msgid "Table added feature is missing title."
+msgstr "Table added feature is missing title."
+
+#: src/Repositories/TableRepository.php:263
+#, fuzzy
+msgid "Table added product is missing asin."
+msgstr "Table added product is missing asin."
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:964
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Table Configuration"
+msgstr "Table Configuration"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:852
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Table data"
+msgstr "Table data"
+
+#: src/Localization/AdminTranslations.php:179
+#, fuzzy
+msgid "Table data will be shown in this page"
+msgstr "Table data will be shown in this page"
+
+#: src/Repositories/TableRepository.php:48
+#: src/Repositories/TableRepository.php:58
+#: src/Repositories/TableRepository.php:116
+#: src/Repositories/TableRepository.php:126 src/Rest/TableRoutes.php:253
+#: src/Rest/TableRoutes.php:263
+#, fuzzy
+msgid "Table does not exist."
+msgstr "Table does not exist."
+
+#: src/Localization/AdminTranslations.php:192
+#: src/Localization/AdminTranslations.php:269
+#, fuzzy
+msgid "Table name"
+msgstr "Table name"
+
+#: src/Repositories/TableRepository.php:248
+#, fuzzy
+msgid "Table name is missing."
+msgstr "Table name is missing."
+
+#: src/Shortcodes/ProductTableShortcode.php:73
+#, fuzzy
+msgid "Table not found or it is not published."
+msgstr "Table not found or it is not published."
+
+#: src/Shortcodes/ProductTableShortcode.php:66
+#, fuzzy
+msgid "Table not found."
+msgstr "Table not found."
+
+#: src/Repositories/TableRepository.php:269
+#, fuzzy
+msgid "Table should have at least one feature added."
+msgstr "Table should have at least one feature added."
+
+#: src/Repositories/TableRepository.php:252
+#, fuzzy
+msgid "Table should have at least one product added."
+msgstr "Table should have at least one product added."
+
+#: src/Repositories/TableRepository.php:285
+#, fuzzy
+msgid "Table status is missing."
+msgstr "Table status is missing."
+
+#: src/Localization/AdminTranslations.php:218
+#, fuzzy
+msgid "Table was successfully created"
+msgstr "Table was successfully created"
+
+#: src/Localization/AdminTranslations.php:227
+#, fuzzy
+msgid "Table was successfully deleted"
+msgstr "Table was successfully deleted"
+
+#: src/Localization/AdminTranslations.php:214
+#, fuzzy
+msgid "Table was successfully saved"
+msgstr "Table was successfully saved"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:951
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Templates and Styles"
+msgstr "Templates and Styles"
+
+#: src/Localization/AdminTranslations.php:102
+#, fuzzy
+msgid ""
+"That's it – every time visitors buy the product from your post, you will "
+"earn a commission from Amazon."
+msgstr ""
+"That's it – every time visitors buy the product from your post, you will "
+"earn a commission from Amazon."
+
+#: src/Localization/AdminTranslations.php:174
+#, fuzzy
+#| msgid ""
+#| "That’s it! After your post published, whenever your visitor buy the "
+#| "product from your post, you will earn commissions."
+msgid ""
+"That's it! After your post published, whenever your visitor buy the product "
+"from your post, you will earn commissions."
+msgstr ""
+"That’s it! After your post published, whenever your visitor buy the product "
+"from your post, you will earn commissions."
+
+#: src/Localization/AdminTranslations.php:38
+#: src/Localization/AdminTranslations.php:50
+#, fuzzy
+msgid ""
+"That's it! Whenever a visitor buys a product through your link, you'll earn "
+"commission."
+msgstr ""
+"That's it! Whenever a visitor buys a product through your link, you'll earn "
+"commission."
+
+#. translators: %s: URL.
+#: src/Errors/AmazonApiError.php:47
+#, fuzzy, php-format
+msgid ""
+"The Access Key is not enabled for accessing Product Advertising API. For "
+"information on registering for Product Advertising API, see <a href=\"%s\" "
+"target=\"_blank\">Register for Product Advertising API</a>"
+msgstr ""
+"The Access Key is not enabled for accessing Product Advertising API. For "
+"information on registering for Product Advertising API, see <a href=\"%s\" "
+"target=\"_blank\">Register for Product Advertising API</a>"
+
+#. translators: %s: URL.
+#: src/Errors/AmazonApiError.php:56
+#, fuzzy, php-format
+msgid ""
+"The Access Key is not enabled for accessing this version of Product "
+"Advertising API. Please migrate your credentials as referred here <a "
+"href=\"%s\" target=\"_blank\">Managing your Existing AWS Security "
+"Credentials for the Product Advertising API</a>."
+msgstr ""
+"The Access Key is not enabled for accessing this version of Product "
+"Advertising API. Please migrate your credentials as referred here <a "
+"href=\"%s\" target=\"_blank\">Managing your Existing AWS Security "
+"Credentials for the Product Advertising API</a>."
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:478
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid ""
+"The block you are attempting to use is currently not supported in the Site "
+"Editor. We apologize for any inconvenience this may cause. Our team is "
+"actively working to enhance compatibility, and we appreciate your "
+"understanding. For the best editing experience, please consider using "
+"post/page editor or await future updates."
+msgstr ""
+"The block you are attempting to use is currently not supported in the Site "
+"Editor. We apologize for any inconvenience this may cause. Our team is "
+"actively working to enhance compatibility, and we appreciate your "
+"understanding. For the best editing experience, please consider using "
+"post/page editor or await future updates."
+
+#. translators: %s: PHP version
+#: hostinger-affiliate-plugin.php:103
+#, fuzzy, php-format
+msgid ""
+"The Hostinger Affiliate plugin requires minimum PHP version of <b>%s</b>. "
+msgstr ""
+"The Hostinger Affiliate plugin requires minimum PHP version of <b>%s</b>."
+
+#: src/Services/ProductFetchService.php:190
+#, fuzzy
+msgid ""
+"There is an issue displaying Amazon products. Please contact the "
+"administrator to check that."
+msgstr ""
+"There is an issue displaying Amazon products. Please contact the "
+"administrator to check that."
+
+#: src/Errors/AmazonApiError.php:36 src/Errors/AmazonApiError.php:89
+#, fuzzy
+msgid "There seems to be a technical problem with your request."
+msgstr "There seems to be a technical problem with your request."
+
+#: src/Errors/AmazonApiError.php:74
+#, fuzzy
+msgid ""
+"There was a problem with your request. Amazon limits the number of requests "
+"you can make to their Product Advertising API. Note that your account will "
+"lose access to Product Advertising API 5.0 if it has not generated referring "
+"sales for a consecutive 30-day period."
+msgstr ""
+"There was a problem with your request. Amazon limits the number of requests "
+"you can make to their Product Advertising API. Note that your account will "
+"lose access to Product Advertising API 5.0 if it has not generated referring "
+"sales for a consecutive 30-day period."
+
+#: src/Localization/AdminTranslations.php:191
+#, fuzzy
+msgid "There was an error saving your settings: "
+msgstr "There was an error saving your settings:"
+
+#: src/Localization/AdminTranslations.php:185
+#, fuzzy
+msgid "There was an error searching for items: "
+msgstr "There was an error searching for items:"
+
+#: amazon-gutenberg-block/dist/index.js:2
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/components/products_selected.js:14
+#: amazon-gutenberg-block/src/components/product_selector.js:18
+#: amazon-gutenberg-block/src/components/product_selector_multiple.js:19
+#: mercado-gutenberg-block/dist/index.js:1
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "There was an error validating product ids: "
+msgstr "There was an error validating product ids:"
+
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "There was an error: "
+msgstr "There was an error:"
+
+#: src/Localization/AdminTranslations.php:186
+#: amazon-gutenberg-block/dist/index.js:2
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/components/products_selected.js:93
+#: amazon-gutenberg-block/src/components/product_selector.js:54
+#: amazon-gutenberg-block/src/components/product_selector_multiple.js:55
+#: mercado-gutenberg-block/dist/index.js:1
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "There was fatal server error while processing your request."
+msgstr "There was fatal server error while processing your request."
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:471
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "This block is not supported while using Site Editor"
+msgstr "This block is not supported while using Site Editor"
+
+#: src/Localization/AdminTranslations.php:216
+#: src/Localization/AdminTranslations.php:219
+#, fuzzy
+msgid "This field is required"
+msgstr "This field is required"
+
+#: src/Localization/AdminTranslations.php:104
+#, fuzzy
+msgid "Three Templates for Your Product(s) Block"
+msgstr "Three Templates for Your Product(s) Block"
+
+#: src/Localization/AdminTranslations.php:265
+#: src/Repositories/TableRepository.php:297
+#, fuzzy
+msgid "Thumbnail"
+msgstr "Thumbnail"
+
+#: src/Localization/AdminTranslations.php:264
+#: src/Repositories/TableRepository.php:296
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:563
+#: amazon-gutenberg-block/src/edit.js:912
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Title"
+msgstr "Title"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:184
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Title length"
+msgstr "Title length"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:211
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Title overwrite enabled?"
+msgstr "Title overwrite enabled?"
+
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/edit.js:505
+#, fuzzy
+msgid ""
+"To gain full access to this block, you need to connect your Amazon "
+"Partnership account."
+msgstr ""
+"To gain full access to this block, you need to connect your Amazon "
+"Partnership account."
+
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid ""
+"To gain full access to this block, you need to enable Mercado Livre "
+"integration."
+msgstr ""
+"To gain full access to this block, you need to enable Mercado Livre "
+"integration."
+
+#: src/Localization/AdminTranslations.php:33
+#: src/Localization/AdminTranslations.php:45
+#, fuzzy
+msgid "To start promoting products, first create a post."
+msgstr "To start promoting products, first create a post."
+
+#: src/Localization/AdminTranslations.php:65
+#, fuzzy
+msgid "Tracking ID"
+msgstr "Tracking ID"
+
+#: src/Localization/AdminTranslations.php:52
+#, fuzzy
+msgid "Tracking ID connected"
+msgstr "Tracking ID connected"
+
+#: src/Localization/AdminTranslations.php:217
+#, fuzzy
+msgid ""
+"Tracking ID format wrong. Lowercase letters, digits and _-. special chars "
+"are allowed."
+msgstr ""
+"Tracking ID format wrong. Lowercase letters, digits and _-. special chars "
+"are allowed."
+
+#: src/Localization/AdminTranslations.php:121
+#: src/Localization/AdminTranslations.php:135
+#, fuzzy
+msgid "Try searching for something else"
+msgstr "Try searching for something else"
+
+#: src/Localization/AdminTranslations.php:297
+#, fuzzy
+msgid "Turkey"
+msgstr "Turkey"
+
+#: src/Localization/AdminTranslations.php:140
+#, fuzzy
+msgid "Tutorial"
+msgstr "Tutorial"
+
+#: src/Localization/AdminTranslations.php:161
+#, fuzzy
+msgid "Tutorial video by"
+msgstr "Tutorial video by"
+
+#: src/Localization/AdminTranslations.php:278
+#, fuzzy
+msgid "Type"
+msgstr "Type"
+
+#: amazon-gutenberg-block/dist/index.js:1
+#: amazon-gutenberg-block/dist/index.js:2
+#: amazon-gutenberg-block/src/components/product_selector.js:100
+#: amazon-gutenberg-block/src/components/product_selector_multiple.js:123
+#: mercado-gutenberg-block/dist/index.js:1
+#, fuzzy
+msgid "Type ASIN (Product ID)"
+msgstr "Type ASIN (Product ID)"
+
+#: src/Localization/AdminTranslations.php:254
+#, fuzzy
+msgid "Type field not added to all product data rows."
+msgstr "Type field not added to all product data rows."
+
+#: amazon-gutenberg-block/dist/index.js:2
+#: amazon-gutenberg-block/src/components/product_selector_multiple.js:179
+#: mercado-gutenberg-block/dist/index.js:1
+#, fuzzy
+msgid "Type the ASINs (Product IDs)"
+msgstr "Type the ASINs (Product IDs)"
+
+#: src/Localization/AdminTranslations.php:298
+#, fuzzy
+msgid "United Arab Emirates"
+msgstr "United Arab Emirates"
+
+#: src/Localization/AdminTranslations.php:299
+#, fuzzy
+msgid "United Kingdom"
+msgstr "United Kingdom"
+
+#: src/Localization/AdminTranslations.php:300
+#, fuzzy
+msgid "United States"
+msgstr "United States"
+
+#: src/Localization/Messages.php:24
+#, fuzzy
+msgid "Unknown display type. Please re-select display type."
+msgstr "Unknown display type. Please re-select display type."
+
+#: src/Localization/AdminTranslations.php:90
+#, fuzzy
+msgid ""
+"Unlock the full potential of your website – monetize it with our plugin to "
+"earn more."
+msgstr ""
+"Unlock the full potential of your website – monetize it with our plugin to "
+"earn more."
+
+#: src/Localization/AdminTranslations.php:232
+#, fuzzy
+msgid "Unpublish"
+msgstr "Unpublish"
+
+#: src/Localization/AdminTranslations.php:257
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/views/TableConfiguration.jsx:36
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "Use the saved table configuration"
+msgstr "Use the saved table configuration"
+
+#: src/Localization/AdminTranslations.php:130
+#, fuzzy
+msgid "View guide"
+msgstr "View guide"
+
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "View Product on Mercado Livre"
+msgstr "View Product on Mercado Livre"
+
+#: src/Localization/AdminTranslations.php:229
+#, fuzzy
+msgid "Visibility"
+msgstr "Visibility"
+
+#: src/Models/Product.php:271
+#, fuzzy
+msgid "Watch on Amazon Prime"
+msgstr "Watch on Amazon Prime"
+
+#: src/Localization/AdminTranslations.php:89
+#, fuzzy
+#| msgid "Welcome to Hostinger Amazon Affiliate Connector!"
+msgid "Welcome to Hostinger Amazon Affiliate!"
+msgstr "Welcome to Hostinger Amazon Affiliate Connector!"
+
+#. translators: %s: user display name
+#: amazon-gutenberg-block/dist/index.js:4
+#: amazon-gutenberg-block/src/edit.js:1043
+#, fuzzy, js-format
+msgid "Welcome, %s!"
+msgstr "Welcome, %s!"
+
+#: src/Localization/AdminTranslations.php:273
+#, fuzzy
+msgid "What's an ASIN code?"
+msgstr "What's an ASIN code?"
+
+#: src/Localization/AdminTranslations.php:98
+#, fuzzy
+msgid "Write down your content that you want to link your Amazon product with."
+msgstr ""
+"Write down your content that you want to link your Amazon product with."
+
+#. translators: %s: PHP version
+#: hostinger-affiliate-plugin.php:107
+#, fuzzy, php-format
+msgid "You are running <b>%s</b> PHP version."
+msgstr "You are running <b>%s</b> PHP version."
+
+#: src/Localization/AdminTranslations.php:272
+#, fuzzy
+msgid ""
+"You can add unlimited products, but only 6 can be shown in a published table."
+msgstr ""
+"You can add unlimited products, but only 6 can be shown in a published table."
+
+#: src/Localization/AdminTranslations.php:302
+#, fuzzy
+msgid ""
+"You can add your comparison table to any post. Whenever a visitor buys a "
+"product through your affiliate link, you'll earn commission."
+msgstr ""
+"You can add your comparison table to any post. Whenever a visitor buys a "
+"product through your affiliate link, you'll earn commission."
+
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "You can also edit your product list later from the right-hand menu."
+msgstr "You can also edit your product list later from the right-hand menu."
+
+#: src/Localization/AdminTranslations.php:213
+#, fuzzy
+#| msgid ""
+#| "You can also hide products so they don’t appear in the table. Products "
+#| "that you delete will need to be added again."
+msgid ""
+"You can also hide products so they don't appear in the table. Products that "
+"you delete will need to be added again."
+msgstr ""
+"You can also hide products so they don’t appear in the table. Products that "
+"you delete will need to be added again."
+
+#: src/Localization/AdminTranslations.php:210
+#, fuzzy
+msgid ""
+"You can also unpublish your table. Deleting it will cause you to lose all "
+"added products."
+msgstr ""
+"You can also unpublish your table. Deleting it will cause you to lose all "
+"added products."
+
+#: src/Localization/AdminTranslations.php:258
+#: amazon-gutenberg-block/dist/index.js:3
+#: amazon-gutenberg-block/src/views/TableConfiguration.jsx:43
+#: mercado-gutenberg-block/dist/index.js:2
+#, fuzzy
+msgid "You can edit the existing table configuration after this step"
+msgstr "You can edit the existing table configuration after this step"
+
+#: src/Localization/AdminTranslations.php:23
+#, fuzzy
+msgid ""
+"You can select both marketplaces and then easily add affiliate links to your "
+"content."
+msgstr ""
+"You can select both marketplaces and then easily add affiliate links to your "
+"content."
+
+#: src/Localization/AdminTranslations.php:251
+#, fuzzy
+#| msgid "You have added too many products. Only 5 are allowed."
+msgid "You have added too many products to display. Only 6 are allowed."
+msgstr "You have added too many products. Only 5 are allowed."
+
+#: src/Localization/AdminTranslations.php:158
+#, fuzzy
+msgid "You have unsaved changes that will be lost if you leave."
+msgstr "You have unsaved changes that will be lost if you leave."
+
+#: src/Localization/AdminTranslations.php:255
+#, fuzzy
+msgid ""
+"You need to add at least one row (title, select) to create a table. Check if "
+"all fields are filled."
+msgstr ""
+"You need to add at least one row (title, select) to create a table. Check if "
+"all fields are filled."
+
+#: src/Localization/AdminTranslations.php:261
+#, fuzzy
+msgid ""
+"You need to add at least one row, two enabled products (max 5 products) to "
+"save changes. Check if all added fields are filled."
+msgstr ""
+"You need to add at least one row, two enabled products (max 5 products) to "
+"save changes. Check if all added fields are filled."
+
+#: src/Localization/AdminTranslations.php:170
+#, fuzzy
+msgid ""
+"You need to choose the main layout for your product(s) block based on your "
+"needs. You can choose between single product, multiple product, or "
+"comparison."
+msgstr ""
+"You need to choose the main layout for your product(s) block based on your "
+"needs. You can choose between single product, multiple product, or "
+"comparison."
+
+#: src/Localization/AdminTranslations.php:248
+#, fuzzy
+msgid "You need to enter table name."
+msgstr "You need to enter table name."
+
+#: src/Localization/AdminTranslations.php:122
+#, fuzzy
+msgid "Your comparison tables"
+msgstr "Your comparison tables"
+
+#: src/Localization/AdminTranslations.php:181
+#, fuzzy
+msgid "Your tables"
+msgstr "Your tables"

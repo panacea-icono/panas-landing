@@ -1,0 +1,30 @@
+# Reference example. Copy needed entries into your real .gitignore
+
+# Secrets
+.env
+.env.*
+
+# WordPress dynamic content
+wp-content/uploads/*
+!wp-content/uploads/.gitkeep
+wp-content/cache/
+wp-content/upgrade/
+wp-content/debug.log
+
+# Languages binaries
+wp-content/languages/*.mo
+wp-content/languages/*.po
+wp-content/languages/*.json
+!wp-content/languages/.gitkeep
+!wp-content/languages/plugins/.gitkeep
+
+# Node / Build
+node_modules/
+dist/
+build/
+coverage/
+
+# IDE / OS
+.DS_Store
+.vscode/
+.idea/

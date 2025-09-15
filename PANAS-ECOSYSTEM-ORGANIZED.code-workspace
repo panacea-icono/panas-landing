@@ -1,0 +1,21 @@
+{
+	"folders": [
+		{
+			"path": "../Desktop/PANAS-ECOSYSTEM-ORGANIZED"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"yaml.schemas": {
+			"https://json.schemastore.org/github-workflow.json": [
+				".github/workflows/*.yml",
+				".github/workflows/*.yaml"
+			],
+			"https://json-schema.org/draft/2020-12/schema": [
+				"config/github/workflows.config.yml"
+			]
+		}
+	}
+}

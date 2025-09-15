@@ -1,0 +1,26 @@
+name: Deploy wp-content to Hostinger
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'wp-content/**'
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Sync wp-content to Hostinger
+        uses: appleboy/scp-action@v0.1.7
+        with:
+          host: ${{ secrets.HOSTINGER_HOST }}
+          port: ${{ secrets.HOSTINGER_PORT }}
+          username: ${{ secrets.HOSTINGER_USER }}
+          key: ${{ secrets.HOSTINGER_SSH_KEY }}
+          source: "wp-content/*"
+          target: "${{ secrets.HOSTINGER_PATH }}/wp-content"
+          strip_components: 0
+

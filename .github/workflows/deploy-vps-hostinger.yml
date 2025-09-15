@@ -1,0 +1,62 @@
+name: Deploy to VPS Hostinger via SSH & API
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+      
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+          cache: 'npm'
+      
+      - name: Install dependencies
+        run: npm ci
+      
+      - name: Build project
+        run: npm run build
+      
+      - name: Deploy to VPS via SSH
+        uses: appleboy/ssh-action@v1.0.3
+        with:
+          host: 31.97.166.138
+          username: drtapiavargas
+          key: ${{ secrets.VPS_SSH_KEY }}
+          port: 22
+          script: |
+            cd /home/drtapiavargas/public_html
+            git pull origin main
+            npm ci --production
+            npm run build
+            pm2 restart panas-landing || pm2 start npm --name "panas-landing" -- run start
+      
+      - name: Copy files to VPS
+        uses: appleboy/scp-action@v0.1.7
+        with:
+          host: 31.97.166.138
+          port: 22
+          username: drtapiavargas
+          key: ${{ secrets.VPS_SSH_KEY }}
+          source: "dist/*"
+          target: /home/drtapiavargas/public_html
+          strip_components: 1
+      
+      - name: Verify deployment via Hostinger API
+        run: |
+          curl -X GET "https://developers.hostinger.com/api/vps/v1/virtual-machines" \
+            -H "Authorization: Bearer ${{ secrets.HOSTINGER_API_KEY }}" \
+            -H "Content-Type: application/json"
+      
+      - name: Notify deployment success
+        run: |
+          echo "✅ Deploy completado exitosamente en Hostinger VPS"
+          echo "🌐 Aplicación disponible en: https://panas-landing.com"

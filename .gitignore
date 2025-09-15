@@ -1,0 +1,59 @@
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Env / secrets
+.env
+.env.*
+*.pem
+*.key
+*.crt
+
+# Node/JS
+node_modules/
+npm-debug.log*
+yarn-error.log*
+dist/
+build/
+coverage/
+
+# Docker
+docker-compose.override.yml
+*.tar
+*.bak
+
+# WordPress
+wp-config.php
+wp-config-sample.php
+wp-content/ai1wm-backups/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/wflogs/
+wp-content/debug.log
+wp-content/object-cache.php
+
+# Languages (keep markers only)
+wp-content/languages/*.mo
+wp-content/languages/*.po
+wp-content/languages/*.json
+!wp-content/languages/.gitkeep
+!wp-content/languages/plugins/.gitkeep
+
+# Uploads (keep marker)
+wp-content/uploads/*
+!wp-content/uploads/.gitkeep
+
+# Logs / backups
+logs/
+*.log
+backups/
+*.sql
+*.tar.gz
+*.zip
+
+# Misc
+tmp/
+temp/
+
